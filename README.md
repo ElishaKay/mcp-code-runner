@@ -10,3 +10,8 @@
 - [x] 支持 MCP 协议
 - [x] 支持代码执行，获得代码执行的结果
 - [ ] 获取代码执行的时间、内存等信息
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/axliupore-mcp-code-runner).
+
